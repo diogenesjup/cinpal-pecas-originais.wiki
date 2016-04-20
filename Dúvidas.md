@@ -1,0 +1,1 @@
+Este espaço tem como objetivo o esclarecimento de dúvidas referentes aos arquivos do catálogo online Cinpal.
